@@ -2,21 +2,21 @@
 
 ### Software Engineering Student | Aspiring Full Stack Developer
 
-I'm a second-year Software Engineering student with a passion for building practical and impactful software projects. I love solving problems, learning modern technologies, and collaborating with others to create solutions that make a difference.
+I'm a third-year Software Engineering student with a passion for building practical and impactful software projects. I love solving problems, learning modern technologies, and collaborating with others to create solutions that make a difference.
 
 ## 🚀 Current Focus
 
 - Full Stack Web Development
-- Frontend: HTML, CSS, JavaScript, Bootstrap, Frameworks (actively learning)
-- Backend: Python, C++, API development
+- Frontend: HTML, CSS, JavaScript, Bootstrap, React
+- Backend: NodeJs, PHP, Python, C++, API development
 - Team-based software engineering projects
 - Data Structures and Algorithms
 - Problem Solving & Competitive Programming
 
 ## 🛠 Technical Skills
 
-- **Languages:** Python, C++, JavaScript (basic), HTML, CSS
-- **Frameworks & Tools:** Bootstrap, Git, GitHub, SQLite, Telegram Bot API
+- **Languages:** NodeJs, PHP, Python, C++, JavaScript (basic), HTML, CSS
+- **Frameworks & Tools:** Bootstrap, Git, GitHub, SQLite, React, Telegram Bot API
 
 ## 📚 Projects
 
