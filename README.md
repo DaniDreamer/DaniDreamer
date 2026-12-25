@@ -40,6 +40,13 @@ I'm continuously improving my technical skills, with particular interest in:
 - I regularly learning to use Git and GitHub for version control, tracking my projects, and documenting my learning journey.
 - Active contributor and learner in software development communities.
 
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=DaniDreamer&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaniDreamer&layout=compact&theme=github_dark&hide_border=true" height="165" />
+</p>
+
 ## 🤝 Connect with Me
 
 - Email: shalomme08@gmail.com
